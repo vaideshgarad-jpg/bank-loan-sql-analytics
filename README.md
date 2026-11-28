@@ -508,46 +508,8 @@ ORDER BY home_ownership;
 
 ---
 
-## 🔍 Areas to Investigate
 
-These are suggested next steps rather than proven conclusions:
 
-- Compare bad loan rates across grades, purposes and terms to find higher-risk groups.
-- Check whether larger loans are charged off more often.
-- Examine how interest rate and DTI relate to loan status across the full portfolio.
-- Review whether lending is too concentrated in a few states or purposes.
-
----
-
-## ▶️ How to Run
-
-1. Clone the repository.
-2. Create a database in SQL Server.
-3. Import your loan data into a table named `bank_table` with the columns listed under Dataset.
-4. Use a date type for `issue_date` and numeric types for amounts, `int_rate` and `dti`.
-5. Open `sql/banksql.sql` in SQL Server Management Studio.
-6. Highlight and run the queries one at a time.
-7. Open `dashboard/finance_project.pdf` to view the report.
-
----
-
-## ⚠️ Limitations
-
-- MTD and PMTD are hard-coded as months 12 and 11.
-- Month filters ignore the year, so the queries assume a single year of data.
-- Status comparisons assume a case-insensitive collation, the usual SQL Server default.
-- Amount received includes loans still in progress.
-- Amount received minus funded amount is a cash comparison, not profit.
-- The dashboard is shared as a static PDF, so it is not interactive in this repository.
-
----
-
-## 🚀 Future Improvements
-
-- Calculate the latest and previous months automatically.
-- Add table creation and data import scripts.
-- Add the Power BI `.pbix` file.
-- Publish an interactive version of the dashboard.
 - Add risk analysis by grade, purpose and state.
 
 ---
